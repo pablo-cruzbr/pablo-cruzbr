@@ -5,7 +5,7 @@ Construo e integro APIs escaláveis em produção com TypeScript, Node.js e Post
 #### 🚀 **Founder Engineer — [Hone AI Mock Interview](https://labs.borderlesscoding.com/ai-mock-interview)**
 Simulador de entrevistas técnicas com IA e feedback em tempo real, criado para devs que querem acelerar a carreira.
 
-- Construí e lancei do zero até produção como founder solo, sendo responsável por produto, arquitetura e desenvolvimento full-stack
+- Participação do zero até a produção como founder, sendo responsável por produto, arquitetura, LLM e desenvolvimento full-stack
 - Participei do desenvolvimento de fluxos de entrevistas com IA, pipelines de feedback com LLM e análise de performance acionável
 - **🏆 2º lugar — Hackathon HB01-2026** · Incubado na [Borderless Coding Labs LLC](https://labs.borderlesscoding.com/) (<img src="https://flagcdn.com/20x15/us.png" width="20" alt="EUA"> EUA), estúdio americano de produtos de IA
 
